@@ -1,0 +1,85 @@
+isacarlos </> — Gestão de equipes e projetos de software
+
+ABRIR A DEMONSTRAÇÃO
+
+Extraia o ZIP e abra Demonstracao-menu-cinza.html no navegador. A demonstração usa
+um projeto de checkout de exemplo. As mudanças ficam no navegador quando
+o armazenamento local está disponível.
+
+INSTALAR NO GOOGLE PLANILHAS
+
+1. Crie uma planilha do Google e abra Extensões → Apps Script.
+2. No arquivo de script padrão (por exemplo, Código.gs), substitua o
+   conteúdo pelo texto de Codigo.gs, deste pacote.
+3. Na seção Arquivos, clique em + → HTML, dê o nome Index e substitua
+   o conteúdo do arquivo novo pelo texto de Index.html, deste pacote.
+4. Salve o projeto. No seletor de funções no topo, escolha configurarBase
+   e clique em Executar. Autorize o acesso solicitado pelo Google.
+   A função prepara as abas Equipe, Projetos e Tarefas e cadastra o exemplo.
+5. Volte à planilha e recarregue a página. Use o menu isacarlos </> →
+   Abrir painel de equipe. Compartilhe a planilha com os outros integrantes
+   como editores para que possam abrir o mesmo painel e salvar alterações.
+
+O menu da planilha funciona no navegador de computador. Para abrir o
+painel em uma aba própria ou no celular, implante o projeto como app da Web.
+
+ATUALIZAR UMA INSTALAÇÃO EXISTENTE
+
+Na planilha que você já usa, abra Extensões → Apps Script e substitua o
+conteúdo de Codigo.gs e Index.html pelo desta versão. Salve, execute
+configurarBase e recarregue a planilha. Os dados existentes são preservados.
+Se você usa a versão de aplicativo da Web, abra Implantar → Gerenciar
+implantações e atualize a implantação existente para uma nova versão.
+
+LINK DO APLICATIVO WEB (OPCIONAL)
+
+No Apps Script, use Implantar → Nova implantação → Aplicativo da Web.
+Em Executar como, escolha Usuário que acessa o aplicativo da Web. Em Quem
+tem acesso, selecione a opção autenticada mais restrita que inclua os três
+integrantes. As opções variam por conta e organização. Compartilhe a
+planilha como editável com essas pessoas e envie a URL da implantação.
+Cada pessoa usa a própria conta Google e pode precisar autorizar o script.
+
+CONECTAR AO GOOGLE TAREFAS (OPCIONAL)
+
+1. No editor do Apps Script, abra Serviços → +, adicione Tasks API com
+   o identificador Tasks e salve. Se você vinculou manualmente um projeto
+   do Google Cloud ao Apps Script, ative a Google Tasks API também nesse
+   projeto no Console do Google Cloud.
+2. No painel, em Equipe → Editar pessoa, preencha o e-mail da conta Google
+   de cada integrante. Use o mesmo endereço com que a pessoa abre o painel.
+3. Cada integrante abre o painel com a própria conta Google. Se usar o app
+   da Web, a implantação deve executar como o usuário que acessa. Após
+   adicionar o serviço a uma implantação existente, publique uma nova versão.
+   Cada pessoa autoriza o acesso ao Google Tarefas quando o Google solicitar.
+4. Selecione o projeto e abra Quadro → Enviar minhas tarefas. A lista pessoal
+   isacarlos recebe suas tarefas em aberto desse projeto, com título e data.
+   Repita o envio ao alterar títulos ou datas. O painel vincula os registros
+   já enviados para atualizar esses itens.
+
+O envio é manual, do painel para o Google Tarefas. Use o painel para atualizar
+as etapas, as revisões e a conclusão da equipe. Tarefas enviadas anteriormente
+podem ser organizadas na lista pessoal. A demonstração é executada no navegador.
+
+PARA COMEÇAR
+
+• Na área Equipe, troque Pessoa 1, Pessoa 2 e Pessoa 3 pelos nomes da sua equipe.
+• O lápis ao lado do seletor edita nome, objetivo e prazo.
+  O botão + cria outro projeto com um quadro separado.
+• Em cada tarefa, escolha etapa, responsável, situação e prioridade. Você pode
+  registrar revisor, prazo, dependência, descrição, critério de aceitação,
+  link de material e o checklist da etapa. Para mover uma tarefa no Kanban,
+  abra o cartão, mude a situação e salve. Dependências em aberto são sinalizadas.
+• Na área Fluxo de software, consulte os checklists de fluxo, modelagem, design,
+  documentação, codificação, revisão de texto, revisão técnica, testes e entrega.
+• A lista ordena as tarefas pela data mais próxima. Uma tarefa em
+  aberto fica atrasada quando seu prazo passa, no fuso da planilha.
+• Abra uma tarefa para arquivá-la. Se precisar recuperá-la,
+  selecione Arquivadas no filtro do quadro e use Restaurar na tarefa.
+
+As três abas são a base dos dados. Use o painel para editar registros e
+mantenha os cabeçalhos e as colunas de identificação. O botão de atualização
+busca as alterações feitas por outras pessoas na mesma planilha.
+
+Este pacote contém Codigo.gs e Index.html para instalar no Apps Script,
+Demonstracao-menu-cinza.html para experimentar no navegador e a licença dos ícones.

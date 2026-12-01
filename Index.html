@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>isacarlos &lt;/&gt; | Gestão de projetos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+@font-face { font-family:'Material Symbols Rounded'; font-weight:500; src:url(data:font/woff2;base64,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) format('woff2'); }
+:root {
+  color-scheme: light;
+  --fundo:#fff; --branco:#fff; --texto:#27192d; --suave:#695e70; --linha:#efe5ee;
+  --rosa:#bc1e68; --rosa-escuro:#9d1857; --rosa-vivo:#ff7aaa; --rosa-claro:#fce9f3;
+  --verde:#1f7454; --violeta:#6547a8; --ambar:#905911; --azul:#3158a0;
+  --sombra:0 8px 28px #0000000a;
+}
+*, *::before, *::after { box-sizing:border-box; }
+html, .workspace { background:var(--fundo); }
+body { margin:0; color:var(--texto); background:var(--fundo); font:400 14px/1.55 'DM Sans',system-ui,sans-serif; }
+button, input, select, textarea { color:inherit; font:inherit; }
+button { cursor:pointer; }
+a { color:inherit; text-decoration:none; }
+button:disabled, input:disabled, select:disabled, textarea:disabled { cursor:not-allowed; opacity:.64; }
+:focus-visible { outline:3px solid #b73780; outline-offset:3px; }
+h1, h2, h3, p { margin:0; }
+h1, h2, h3, .brand, .metric-value, .ring-value { font-family:'Manrope',system-ui,sans-serif; }
+.icon { font-family:'Material Symbols Rounded'; font-size:20px; width:1em; height:1em; flex:0 0 auto; display:inline-block; line-height:1; letter-spacing:normal; text-transform:none; white-space:nowrap; overflow:hidden; font-feature-settings:'liga'; font-weight:500; font-style:normal; direction:ltr; }
+.app-shell { display:grid; grid-template-columns:218px minmax(0,1fr); min-height:100dvh; }
+.sidebar { position:sticky; top:0; align-self:start; display:flex; flex-direction:column; height:100dvh; background:var(--branco); border-right:1px solid var(--linha); padding:26px 16px 16px; }
+.brand { display:inline-flex; align-items:center; gap:10px; width:max-content; margin:0 7px 45px; color:var(--rosa); font-weight:800; font-size:25px; letter-spacing:-.065em; }
+.brand-mark { display:grid; place-items:center; width:39px; height:39px; border-radius:12px; background:var(--rosa-claro); font:700 16px/1 ui-monospace,monospace; letter-spacing:-.09em; }
+.navigation { display:grid; gap:5px; }
+.nav-link { display:flex; align-items:center; gap:11px; width:100%; padding:11px 10px; border:1px solid transparent; border-radius:10px; background:transparent; color:var(--suave); text-align:left; font-weight:600; }
+.nav-link:hover { background:#f2f2f2; color:#333; }
+.nav-link:active, .nav-link.is-active { border-color:#d4d4d4; background:#e8e8e8; color:#333; font-weight:700; }
+.nav-link:focus-visible { outline-color:#737373; }
+.sidebar-footer { margin-top:auto; }
+.sheet-link { display:flex; align-items:center; gap:8px; padding:10px 8px; color:var(--suave); font-size:13px; }
+.sheet-link:hover { color:var(--rosa-escuro); }
+.sheet-link .icon:last-child { margin-left:auto; font-size:16px; }
+.demo-note { margin:5px; padding:10px; border-radius:10px; background:#f8f0f7; color:var(--suave); font-size:12px; }
+.topbar { min-height:68px; display:flex; align-items:center; gap:14px; padding:10px clamp(16px,3.2vw,48px); background:var(--branco); border-bottom:1px solid var(--linha); }
+.topbar-label { display:flex; align-items:center; gap:7px; color:var(--suave); font-size:13px; font-weight:600; white-space:nowrap; }
+.topbar-label .icon { font-size:18px; color:var(--rosa); }
+.project-selector { display:flex; gap:7px; align-items:center; min-width:0; }
+.project-selector select { max-width:min(33vw,330px); min-width:0; text-overflow:ellipsis; font-weight:700; }
+.topbar-actions { display:flex; align-items:center; gap:8px; margin-left:auto; }
+main { max-width:1470px; margin:auto; min-width:0; padding:30px clamp(16px,3.2vw,48px) 46px; }
+.view-header { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:21px; }
+.view-header h1 { font-size:clamp(26px,3vw,38px); line-height:1.14; font-weight:800; letter-spacing:-.055em; }
+.view-header p { color:var(--suave); margin-top:5px; }
+.view-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.button, .icon-button, .segmented button { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:39px; border:1px solid #eadde9; border-radius:9px; background:var(--branco); color:var(--texto); font-weight:700; line-height:1.2; }
+.button { padding:8px 13px; text-align:center; }
+.icon-button { width:39px; flex:none; padding:0; }
+.button .icon, .icon-button .icon { font-size:18px; }
+.button:hover, .icon-button:hover { background:#f9f1f7; border-color:#e7c7dc; }
+.primary { border-color:var(--rosa); background:var(--rosa); color:#fff; }
+.primary:hover { background:var(--rosa-escuro); border-color:var(--rosa-escuro); }
+.subtle { border-color:transparent; background:transparent; }
+.hero { position:relative; isolation:isolate; overflow:hidden; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:28px; min-height:225px; padding:29px clamp(20px,3vw,38px); border-radius:18px; color:#fff; background:linear-gradient(112deg,#32132a 12%,#521b45 65%,#712856); box-shadow:0 9px 28px #00000023; }
+.hero::before, .hero::after { position:absolute; z-index:-1; content:''; width:510px; height:510px; border:1px solid #ffa6ce29; border-radius:50%; pointer-events:none; }
+.hero::before { right:-151px; top:-295px; box-shadow:0 0 0 27px #ffa6ce13,0 0 0 57px #ffa6ce12,0 0 0 89px #ffa6ce0d; }
+.hero::after { right:-95px; bottom:-423px; box-shadow:0 0 0 34px #ffa6ce17; }
+.hero-date { display:inline-flex; align-items:center; gap:6px; width:max-content; max-width:100%; padding:4px 9px; border-radius:99px; background:#fff2fc19; color:#ffcee4; font-size:12px; font-weight:700; }
+.hero-date .icon { font-size:15px; }
+.hero h2 { margin:12px 0 6px; font-weight:800; font-size:clamp(28px,4vw,45px); line-height:1.1; letter-spacing:-.055em; overflow-wrap:anywhere; }
+.hero p { max-width:59ch; color:#f2d8e9; overflow-wrap:anywhere; }
+.hero .button { margin-top:17px; border-color:#f99cc16b; background:#ffffff12; color:#fff; }
+.hero .button:hover { background:#ffffff27; }
+.hero-progress { display:grid; justify-items:center; gap:10px; min-width:138px; color:#f7e1ed; font-size:12px; text-align:center; }
+.ring { display:grid; place-items:center; width:112px; height:112px; border-radius:50%; background:conic-gradient(#ff87b5 var(--progresso),#ffffff2a 0); }
+.ring-inner { display:grid; place-content:center; width:94px; height:94px; border-radius:50%; background:#552044; }
+.ring-value { color:#fff; font-weight:800; font-size:27px; letter-spacing:-.05em; }
+.metric-grid { display:grid; gap:12px; grid-template-columns:repeat(4,minmax(0,1fr)); margin:17px 0; }
+.metric-card { display:grid; grid-template-columns:auto 1fr; gap:11px; align-items:center; min-height:82px; padding:13px; border-radius:13px; border:1px solid var(--linha); background:var(--branco); box-shadow:var(--sombra); }
+.metric-card:hover { border-color:#dfb5ce; }
+.metric-card .metric-icon, .stage-icon { display:grid; place-items:center; width:37px; height:37px; border-radius:10px; }
+.metric-card p { color:var(--suave); font-size:12px; font-weight:600; }
+.metric-result { min-width:0; text-align:left; }
+.metric-value { display:block; font-size:23px; font-weight:800; line-height:1.1; }
+.dashboard-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:16px; align-items:start; }
+.panel { min-width:0; border:1px solid var(--linha); border-radius:14px; background:var(--branco); box-shadow:var(--sombra); }
+.panel-header { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:17px 17px 11px; }
+.panel-header h2 { font-size:17px; line-height:1.2; font-weight:800; letter-spacing:-.025em; }
+.text-button { display:inline-flex; align-items:center; gap:5px; padding:5px 0; border:0; background:none; color:var(--rosa-escuro); font-weight:700; font-size:12px; white-space:nowrap; }
+.text-button:hover { text-decoration:underline; }
+.text-button .icon { font-size:16px; }
+.clean-list { display:grid; margin:0; padding:0 16px 8px; list-style:none; }
+.flow-row, .deadline-row { display:grid; align-items:center; gap:10px; width:100%; padding:9px 0; border:0; border-top:1px solid #f4ecf3; background:none; text-align:left; }
+.flow-row:hover, .deadline-row:hover { color:var(--rosa-escuro); }
+.flow-row { grid-template-columns:auto minmax(105px,1fr) minmax(40px,.65fr) auto; }
+.flow-row .stage-icon { width:30px; height:30px; border-radius:8px; }
+.flow-row .icon { font-size:17px; }
+.row-title { display:block; min-width:0; overflow-wrap:anywhere; font-size:13px; font-weight:700; }
+.row-detail { display:block; color:var(--suave); font-size:11px; }
+.row-count { color:var(--suave); font-size:11px; white-space:nowrap; }
+.meter { height:5px; border-radius:99px; background:#f5e7f1; overflow:hidden; }
+.meter span { display:block; height:100%; border-radius:inherit; background:#c33d7c; }
+.deadline-row { grid-template-columns:minmax(0,1fr) auto auto; }
+.deadline-date { padding:3px 7px; border-radius:7px; background:#f5eef6; color:var(--suave); font-size:11px; font-weight:700; white-space:nowrap; }
+.overdue { color:#a82046 !important; background:#fce9ef; }
+.avatar { display:inline-grid; place-items:center; width:29px; height:29px; border-radius:50%; font-size:10px; font-weight:800; white-space:nowrap; }
+.avatar-0, .ac-rosa { color:var(--rosa-escuro); background:#fce8f2; }
+.avatar-1, .ac-violeta { color:var(--violeta); background:#efe8fc; }
+.avatar-2, .ac-azul { color:var(--azul); background:#eaf0ff; }
+.ac-verde { color:var(--verde); background:#e7f5ee; }
+.ac-ambar { color:var(--ambar); background:#fff0df; }
+.ac-neutra { color:#615769; background:#f1ecf2; }
+.filters { display:flex; align-items:end; flex-wrap:wrap; gap:9px; padding:12px; margin-bottom:13px; }
+.filter, .field { display:grid; gap:4px; min-width:0; }
+.filter { flex:1 1 117px; }
+.filter-search { flex:1.4 1 190px; }
+.filter > span, .field > span, fieldset legend { color:var(--suave); font-size:12px; font-weight:700; }
+input:not([type=checkbox]), textarea, select { min-width:0; min-height:39px; width:100%; padding:8px 10px; border:1px solid #e9dce7; border-radius:8px; background:#fff; }
+textarea { min-height:75px; resize:vertical; }
+input::placeholder, textarea::placeholder { color:#807188; opacity:1; }
+.segmented { display:flex; align-items:center; gap:3px; padding:3px; background:#f4eaf2; border-radius:10px; }
+.segmented button { border:0; min-height:33px; padding:5px 9px; border-radius:7px; background:transparent; font-size:12px; white-space:nowrap; }
+.segmented button[aria-pressed=true] { color:var(--rosa-escuro); background:#fff; box-shadow:0 1px 4px #4d1d4b18; }
+.segmented .icon { font-size:16px; }
+.kanban { display:grid; grid-template-columns:repeat(5,minmax(170px,1fr)); gap:10px; overflow-x:auto; padding:0 1px 10px; }
+.column { min-width:0; min-height:220px; padding:8px; border:1px solid var(--linha); border-radius:12px; background:#f8f1f7; }
+.column-header { display:flex; align-items:center; justify-content:space-between; gap:4px; padding:3px 1px 8px; }
+.column .count { padding:0 6px; border-radius:8px; background:#efe3ee; color:#69516a; font-size:11px; font-weight:700; }
+.status, .stage-chip { display:inline-flex; align-items:center; gap:5px; width:max-content; max-width:100%; padding:3px 6px; border-radius:6px; font-size:11px; font-weight:700; }
+.status::before { content:''; flex:none; width:6px; height:6px; border-radius:50%; background:currentColor; }
+.task-card { display:grid; gap:7px; width:100%; margin-bottom:7px; padding:9px; background:#fff; border:1px solid var(--linha); border-radius:9px; text-align:left; }
+.task-card:hover { border-color:#dcb2cc; }
+.task-card strong { font-size:13px; overflow-wrap:anywhere; }
+.task-card-footer { display:flex; justify-content:space-between; align-items:center; gap:5px; }
+.task-card .avatar { width:24px; height:24px; font-size:9px; }
+.card-detail { color:var(--suave); font-size:11px; overflow-wrap:anywhere; }
+.card-detail.waiting { color:#865214; }
+.column-empty, .empty { color:var(--suave); font-size:13px; }
+.column-empty { padding:3px; }
+.empty { padding:18px; }
+.table-wrap { overflow:auto; }
+.tasks-table { width:100%; border-collapse:collapse; text-align:left; }
+.tasks-table th, .tasks-table td { padding:10px 12px; border-bottom:1px solid var(--linha); }
+.tasks-table th { color:var(--suave); background:#f9f3f8; font-size:11px; white-space:nowrap; }
+.tasks-table td { font-size:12px; }
+.tasks-table tr:last-child td { border-bottom:0; }
+.tasks-table td:first-child { min-width:155px; max-width:340px; }
+.task-link { padding:0; border:0; background:none; color:var(--texto); text-align:left; font-weight:700; overflow-wrap:anywhere; }
+.task-link:hover { color:var(--rosa-escuro); text-decoration:underline; }
+.person-inline { display:inline-flex; align-items:center; gap:6px; }
+.team-grid, .process-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; }
+.team-card, .process-card { padding:17px; display:grid; align-content:start; gap:10px; }
+.team-card header, .process-card header { display:flex; gap:10px; align-items:center; }
+.team-card .avatar { width:42px; height:42px; font-size:13px; }
+.team-card h2, .process-card h2 { font-size:16px; font-weight:800; overflow-wrap:anywhere; }
+.team-card p, .process-card p { color:var(--suave); font-size:13px; overflow-wrap:anywhere; }
+.team-meta { padding:10px 0; border-top:1px solid var(--linha); border-bottom:1px solid var(--linha); }
+.team-card .button, .process-card .button { justify-self:start; }
+.guide-list { margin:1px 0 5px; padding-left:18px; color:var(--texto); font-size:12px; }
+.guide-list li { margin-bottom:4px; }
+.state-panel { display:grid; justify-items:center; gap:13px; padding:40px 18px; text-align:center; }
+.state-panel h1 { font-size:24px; }
+.spinner { width:25px; height:25px; border:3px solid #f4dbea; border-top-color:var(--rosa); border-radius:50%; animation:girar .85s linear infinite; }
+@keyframes girar { to { transform:rotate(360deg); } }
+#editor { width:min(700px,calc(100vw - 22px)); max-height:calc(100dvh - 24px); padding:0; border:1px solid #e8d7e6; border-radius:15px; color:var(--texto); box-shadow:0 20px 80px #2c172b60; }
+#editor::backdrop { background:#28142880; }
+.editor-header, .editor-footer { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:13px 19px; background:#fff; }
+.editor-header { position:sticky; top:0; z-index:1; border-bottom:1px solid var(--linha); }
+.editor-header h2 { font-size:20px; font-weight:800; letter-spacing:-.035em; }
+.editor-body { display:grid; gap:11px; padding:16px 19px; }
+.editor-footer { position:sticky; bottom:0; border-top:1px solid var(--linha); flex-wrap:wrap; }
+.editor-footer > div { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:7px; margin-left:auto; }
+.fields-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; }
+fieldset { min-width:0; margin:0; padding:5px 10px 10px; border:1px solid #eadde9; border-radius:8px; }
+.check-row { display:flex; align-items:center; gap:7px; padding:2px 0; font-size:13px; }
+.check-row input { accent-color:var(--rosa); width:15px; height:15px; flex:none; }
+.editor-note, .form-error { padding:9px; border-radius:7px; font-size:12px; }
+.editor-note { color:#795015; background:#fff4e7; }
+.form-error { color:#9b1741; background:#fdebf0; }
+.form-error[hidden], .editor-note[hidden] { display:none; }
+.artifact-link { display:inline-flex; align-items:center; gap:5px; width:max-content; color:var(--rosa-escuro); font-size:12px; text-decoration:underline; }
+.artifact-link .icon { font-size:16px; }
+.toasts { position:fixed; z-index:5; right:15px; bottom:15px; }
+.toast { display:flex; align-items:center; gap:9px; padding:10px 13px; border:1px solid #dcebe1; border-radius:10px; background:#fff; color:#255e43; box-shadow:0 5px 20px #3c162027; }
+.toast-error { color:#9b1741; border-color:#f5d9e3; }
+@media (max-width: 1050px) { .metric-card { grid-template-columns:1fr; gap:6px; align-items:start; } }
+@media (max-width: 900px) { .app-shell { grid-template-columns:170px minmax(0,1fr); } .sidebar { padding-inline:10px; } .dashboard-grid { grid-template-columns:1fr; } .team-grid,.process-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width: 660px) {
+  .app-shell { grid-template-columns:minmax(0,1fr); }
+  .sidebar { position:relative; height:auto; padding:10px 12px 0; border-right:0; border-bottom:1px solid var(--linha); }
+  .brand { margin:0 0 7px; font-size:22px; } .brand-mark { width:33px; height:33px; font-size:13px; }
+  .navigation { display:flex; gap:3px; overflow-x:auto; padding:2px 0 7px; }
+  .nav-link { flex:none; width:auto; gap:5px; padding:7px; font-size:12px; } .nav-link .icon { font-size:16px; }
+  .sidebar-footer { position:absolute; right:12px; top:8px; } .sheet-link { font-size:0; padding:7px; } .sheet-link .icon:last-child { display:none; }
+  .demo-note { margin:1px 0; padding:6px; }
+  .topbar { min-height:55px; gap:7px; padding-inline:12px; } .topbar-label { display:none; }
+  .project-selector select { max-width:min(56vw,310px); }
+  main { padding-top:19px; } .view-header { margin-bottom:14px; }
+  .hero { min-height:0; padding:17px; gap:10px; }
+  .hero-progress { min-width:0; } .ring { width:76px; height:76px; } .ring-inner { width:64px; height:64px; } .ring-value { font-size:20px; }
+  .hero h2 { font-size:clamp(23px,7vw,32px); } .hero p { font-size:13px; }
+  .metric-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+  .metric-card { grid-template-columns:auto 1fr; gap:8px; min-height:60px; padding:8px; align-items:center; }
+  .metric-card .metric-icon { width:31px; height:31px; } .metric-value { font-size:20px; }
+  .team-grid,.process-grid { grid-template-columns:1fr; gap:8px; }
+  .editor-header, .editor-footer, .editor-body { padding-inline:12px; }
+}
+@media (max-width: 425px) { .navigation { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); overflow:visible; } }
+@media (max-width: 355px) { .hero-progress { font-size:10px; } .fields-grid { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:0.01ms !important; } }
+</style>
+
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#visao" data-acao="nav" data-id="visao" aria-label="isacarlos, visão geral">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>isacarlos</span>
+      </a>
+      <nav id="navegacao" class="navigation" aria-label="Menu principal">
+        <button class="nav-link is-active" type="button" data-acao="nav" data-id="visao" aria-current="page"><span class="icon" aria-hidden="true">grid_view</span>Visão geral</button>
+        <button class="nav-link" type="button" data-acao="nav" data-id="quadro"><span class="icon" aria-hidden="true">view_kanban</span>Quadro</button>
+        <button class="nav-link" type="button" data-acao="nav" data-id="fluxo"><span class="icon" aria-hidden="true">account_tree</span>Fluxo de software</button>
+        <button class="nav-link" type="button" data-acao="nav" data-id="equipe"><span class="icon" aria-hidden="true">group</span>Equipe</button>
+      </nav>
+      <div id="menu-rodape" class="sidebar-footer"></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-label"><span class="icon" aria-hidden="true">list_alt</span> Projetos</div>
+        <div id="seletor-projeto" class="project-selector"></div>
+        <div id="acoes-topo" class="topbar-actions"></div>
+      </header>
+      <main id="conteudo" tabindex="-1" aria-busy="true">
+        <section class="state-panel"><span class="spinner" aria-hidden="true"></span><p>Carregando seu painel…</p></section>
+      </main>
+    </div>
+  </div>
+  <dialog id="editor" aria-labelledby="editor-titulo"></dialog>
+  <div id="avisos" class="toasts" aria-live="polite" aria-atomic="true"></div>
+<script>
+(() => {
+  'use strict';
+
+  const $ = id => document.getElementById(id);
+  const conteudo = $('conteudo');
+  const editor = $('editor');
+  const estado = {base:null, projetoId:'', tela:'visao', formato:'quadro', filtros:filtrosPadrao(), salvando:false, carregando:false, enviando:false};
+  const mensagens = {salvarTarefa:'Tarefa salva.', salvarPessoa:'Dados da pessoa atualizados.', salvarProjeto:'Projeto salvo.'};
+  const escapar = valor => String(valor ?? '').replace(/[&<>"']/g, caractere => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[caractere]));
+  const icone = nome => `<span class="icon" aria-hidden="true">${escapar(nome)}</span>`;
+  const porId = (lista, id) => lista.find(item => item.id === id);
+  const projetoAtual = () => porId(estado.base.projetos, estado.projetoId);
+  const tarefasDoProjeto = () => estado.base.tarefas.filter(tarefa => tarefa.projetoId === estado.projetoId);
+  const etapaDe = id => porId(estado.base.etapas, id) || {nome:'Etapa indefinida', cor:'neutra', itens:[]};
+  const situacaoDe = id => porId(estado.base.status, id) || {nome:'Situação indefinida', cor:'neutra'};
+  const concluida = tarefa => tarefa.status === 'concluida';
+  const atrasada = tarefa => !tarefa.arquivada && !concluida(tarefa) && tarefa.prazo && tarefa.prazo < estado.base.hoje;
+  const ativas = () => tarefasDoProjeto().filter(tarefa => !tarefa.arquivada);
+
+  function filtrosPadrao(parcial = {}) {
+    return Object.assign({busca:'', etapa:'', responsavel:'', status:'', arquivo:'ativas'}, parcial);
+  }
+
+  function chamar(acao, dados) {
+    if (typeof window.operarDemo === 'function') return window.operarDemo(acao, dados);
+    return new Promise((resolve, reject) => {
+      if (!window.google || !google.script || !google.script.run) {
+        reject(new Error('Abra o painel pelo Google Planilhas ou pela URL implantada.'));
+        return;
+      }
+      google.script.run.withSuccessHandler(resolve).withFailureHandler(reject).operar(acao, dados || {});
+    });
+  }
+
+  function mensagem(erro) {
+    return String(erro && erro.message || erro || 'Tente novamente.').replace(/^(?:Exception|Error):\s*/, '');
+  }
+
+  function avisar(texto, erro = false, duracao = 3200) {
+    $('avisos').innerHTML = `<div class="toast${erro ? ' toast-error' : ''}">${icone(erro ? 'warning' : 'check_circle')}${escapar(texto)}</div>`;
+    clearTimeout(avisar.timer);
+    avisar.timer = setTimeout(() => { $('avisos').textContent = ''; }, duracao);
+  }
+
+  async function carregar() {
+    if (estado.carregando || estado.salvando) return;
+    estado.carregando = true;
+    conteudo.setAttribute('aria-busy', 'true');
+    const botao = $('atualizar');
+    if (botao) botao.disabled = true;
+    try {
+      estado.base = await chamar('carregar');
+      if (!projetoAtual()) estado.projetoId = (estado.base.projetos[0] || {}).id || '';
+      renderizar();
+      if (botao) avisar('Painel atualizado.');
+    } catch (erro) {
+      if (estado.base) {
+        avisar(mensagem(erro), true);
+      } else {
+        conteudo.innerHTML = `<section class="state-panel"><h1>O painel não pôde ser carregado</h1><p role="alert">${escapar(mensagem(erro))}</p>${botaoAcao('Tentar novamente', 'atualizar', {icone:'refresh', classe:'primary'})}</section>`;
+      }
+    } finally {
+      estado.carregando = false;
+      conteudo.setAttribute('aria-busy', 'false');
+      if ($('atualizar')) $('atualizar').disabled = false;
+    }
+  }
+
+  function botaoAcao(rotulo, acao, opcoes = {}) {
+    const {id='', icone:nome='', classe='', compacto=false, atributo=''} = opcoes;
+    return `<button type="button" class="${compacto ? 'icon-button' : 'button'} ${classe}" data-acao="${acao}" data-id="${escapar(id)}" ${compacto ? `aria-label="${escapar(rotulo)}" title="${escapar(rotulo)}"` : ''} ${atributo}>${nome ? icone(nome) : ''}${compacto ? '' : escapar(rotulo)}</button>`;
+  }
+
+  function opcoes(lista, selecionado, semValor, chave = 'nome') {
+    return (semValor === undefined ? '' : `<option value="">${escapar(semValor)}</option>`) + lista.map(item =>
+      `<option value="${escapar(item.id)}" ${item.id === selecionado ? 'selected' : ''}>${escapar(item[chave])}</option>`).join('');
+  }
+
+  function urlSegura(valor) {
+    try {
+      const url = new URL(valor);
+      return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function dataLegivel(valor, completa = false) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(valor)) return 'Sem prazo';
+    const data = new Date(valor + 'T12:00:00Z');
+    if (isNaN(data)) return 'Sem prazo';
+    const formato = completa ? {day:'2-digit', month:'2-digit', year:'numeric'} : {day:'2-digit', month:'short'};
+    return new Intl.DateTimeFormat('pt-BR', {...formato, timeZone:'UTC'}).format(data).replace(' de ', ' ').replace('.', '');
+  }
+
+  function percentual(parte, total) {
+    return total ? Math.round(100 * parte / total) : 0;
+  }
+
+  function ordenarPrazo(a, b) {
+    return (a.prazo || '9999').localeCompare(b.prazo || '9999') || a.titulo.localeCompare(b.titulo, 'pt-BR');
+  }
+
+  function avatar(id) {
+    const indice = estado.base.equipe.findIndex(item => item.id === id);
+    const pessoa = estado.base.equipe[indice];
+    if (!pessoa) return '';
+    const iniciais = pessoa.nome.split(/\s+/).filter(Boolean).slice(0, 2).map(parte => Array.from(parte)[0]).join('').toLocaleUpperCase('pt-BR');
+    return `<span class="avatar avatar-${indice % 3}" aria-label="${escapar(pessoa.nome)}" title="${escapar(pessoa.nome)}">${escapar(iniciais)}</span>`;
+  }
+
+  function cabecalho(titulo, resumo, acao = '') {
+    return `<div class="view-header"><div><h1>${titulo}</h1>${resumo ? `<p>${escapar(resumo)}</p>` : ''}</div>${acao}</div>`;
+  }
+
+  function novaTarefa(etapa = '') {
+    return botaoAcao('Nova tarefa', 'nova-tarefa', {id:etapa, icone:'add', classe:'primary'});
+  }
+
+  function renderizar() {
+    const projeto = projetoAtual();
+    $('seletor-projeto').innerHTML = `${estado.base.projetos.length ? `<select id="projeto-atual" aria-label="Projeto atual">${opcoes(estado.base.projetos, estado.projetoId)}</select>` : ''}
+      ${projeto ? botaoAcao('Editar projeto', 'editar-projeto', {icone:'edit', compacto:true}) : ''}
+      ${botaoAcao('Novo projeto', 'novo-projeto', {icone:'add', compacto:true})}`;
+    $('acoes-topo').innerHTML = botaoAcao('Atualizar painel', 'atualizar', {icone:'refresh', compacto:true, atributo:'id="atualizar"'});
+    const planilha = urlSegura(estado.base.planilhaUrl);
+    $('menu-rodape').innerHTML = planilha ? `<a class="sheet-link" href="${escapar(planilha)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir Google Planilhas">${icone('table_chart')} Google Planilhas ${icone('open_in_new')}</a>` : '<p class="demo-note">Demonstração local</p>';
+    document.querySelectorAll('.nav-link').forEach(botao => {
+      const ativo = botao.dataset.id === estado.tela;
+      botao.classList.toggle('is-active', ativo);
+      if (ativo) botao.setAttribute('aria-current', 'page');
+      else botao.removeAttribute('aria-current');
+    });
+    if (estado.tela === 'equipe') conteudo.innerHTML = equipe();
+    else if (estado.tela === 'fluxo') conteudo.innerHTML = fluxo();
+    else if (!projeto) {
+      conteudo.innerHTML = cabecalho(estado.tela === 'quadro' ? 'Quadro' : 'Visão geral', '') + `<div class="panel state-panel"><p>Crie um projeto para organizar as tarefas da equipe.</p>${botaoAcao('Novo projeto', 'novo-projeto', {icone:'add', classe:'primary'})}</div>`;
+    } else if (estado.tela === 'quadro') {
+      conteudo.innerHTML = quadro();
+      renderizarQuadro();
+    } else conteudo.innerHTML = visao(projeto);
+  }
+
+  function visao(projeto) {
+    const tarefas = ativas();
+    const terminadas = tarefas.filter(concluida).length;
+    const porcentagem = percentual(terminadas, tarefas.length);
+    const indicadores = [
+      ['Tarefas', tarefas.length, '', 'checklist', 'rosa'],
+      ['Em andamento', tarefas.filter(t => t.status === 'andamento').length, 'andamento', 'schedule', 'violeta'],
+      ['Bloqueadas', tarefas.filter(t => t.status === 'bloqueada').length, 'bloqueada', 'warning', 'ambar'],
+      ['Em atraso', tarefas.filter(atrasada).length, 'atraso', 'calendar_today', 'rosa']
+    ];
+    const prazos = tarefas.filter(t => !concluida(t) && t.prazo).sort(ordenarPrazo).slice(0, 6);
+    return `${cabecalho('Visão geral', 'Acompanhe o andamento e os prazos do projeto.', novaTarefa())}
+      <section class="hero" aria-label="Resumo do projeto">
+        <div><span class="hero-date">${icone('calendar_today')} ${projeto.prazo ? `Prazo do projeto · ${dataLegivel(projeto.prazo, true)}` : 'Projeto sem prazo'}</span>
+          <h2>${escapar(projeto.nome)}</h2>${projeto.objetivo ? `<p>${escapar(projeto.objetivo)}</p>` : ''}
+          ${botaoAcao('Abrir quadro', 'abrir-quadro', {icone:'arrow_forward'})}</div>
+        <div class="hero-progress"><div class="ring" role="meter" aria-label="Tarefas concluídas" aria-valuenow="${porcentagem}" aria-valuemin="0" aria-valuemax="100" style="--progresso:${porcentagem}%"><div class="ring-inner"><span class="ring-value">${porcentagem}%</span></div></div><span>${terminadas} de ${tarefas.length} concluídas</span></div>
+      </section>
+      <div class="metric-grid">${indicadores.map(([nome, valor, filtro, simbolo, cor]) => `<button type="button" class="metric-card" data-acao="abrir-quadro" data-id="${filtro}"><span class="metric-icon ac-${cor}">${icone(simbolo)}</span><span class="metric-result"><strong class="metric-value">${valor}</strong><span>${nome}</span></span></button>`).join('')}</div>
+      <div class="dashboard-grid">
+        <section class="panel"><header class="panel-header"><h2>Etapas do software</h2><button type="button" class="text-button" data-acao="nav" data-id="fluxo">Ver fluxo ${icone('arrow_forward')}</button></header>
+          <ul class="clean-list">${estado.base.etapas.map(etapa => {
+            const daEtapa = tarefas.filter(t => t.etapa === etapa.id);
+            const feitas = daEtapa.filter(concluida).length;
+            return `<li><button class="flow-row" type="button" data-acao="filtrar-etapa" data-id="${etapa.id}"><span class="stage-icon ac-${etapa.cor}">${icone(etapa.icone)}</span><span class="row-title">${escapar(etapa.nome)}</span><span class="meter" aria-hidden="true"><span style="width:${percentual(feitas, daEtapa.length)}%"></span></span><span class="row-count" aria-label="${feitas} de ${daEtapa.length} tarefas concluídas">${feitas}/${daEtapa.length}</span></button></li>`;
+          }).join('')}</ul>
+        </section>
+        <section class="panel"><header class="panel-header"><h2>Prazos em aberto</h2><button type="button" class="text-button" data-acao="abrir-lista">Ver tarefas ${icone('arrow_forward')}</button></header>
+          ${prazos.length ? `<ul class="clean-list">${prazos.map(t => `<li><button class="deadline-row" type="button" data-acao="editar-tarefa" data-id="${escapar(t.id)}"><span><span class="row-title">${escapar(t.titulo)}</span><span class="row-detail">${escapar(etapaDe(t.etapa).nome)}</span></span><time datetime="${escapar(t.prazo)}" class="deadline-date ${atrasada(t) ? 'overdue' : ''}">${atrasada(t) ? 'Atrasada · ' : ''}${dataLegivel(t.prazo)}</time>${avatar(t.responsavelId)}</button></li>`).join('')}</ul>` : '<p class="empty">Nenhuma tarefa em aberto com prazo definido.</p>'}
+        </section>
+      </div>`;
+  }
+
+  function quadro() {
+    const filtros = estado.filtros;
+    const situacoes = [...estado.base.status, {id:'atraso', nome:'Em atraso'}];
+    const enviar = botaoAcao('Enviar minhas tarefas', 'enviar-google', {icone:'checklist', atributo:estado.enviando ? 'disabled aria-busy="true"' : ''});
+    return `${cabecalho('Quadro de tarefas', projetoAtual().nome, `<div class="view-actions">${enviar}${novaTarefa(filtros.etapa)}</div>`)}
+      <div class="panel filters">
+        <label class="filter filter-search"><span>Buscar</span><input type="search" id="filtro-busca" placeholder="Título ou descrição" value="${escapar(filtros.busca)}"></label>
+        <label class="filter"><span>Etapa</span><select id="filtro-etapa">${opcoes(estado.base.etapas, filtros.etapa, 'Todas')}</select></label>
+        <label class="filter"><span>Responsável</span><select id="filtro-responsavel">${opcoes(estado.base.equipe, filtros.responsavel, 'Todos')}</select></label>
+        <label class="filter"><span>Situação</span><select id="filtro-status">${opcoes(situacoes, filtros.status, 'Todas')}</select></label>
+        <label class="filter"><span>Arquivo</span><select id="filtro-arquivo">${opcoes([{id:'ativas', nome:'Tarefas ativas'}, {id:'arquivadas', nome:'Arquivadas'}], filtros.arquivo)}</select></label>
+        <div class="segmented" aria-label="Formato de exibição">
+          ${botaoAcao('Kanban', 'formato', {id:'quadro', icone:'view_kanban', atributo:`aria-pressed="${estado.formato === 'quadro'}"`})}
+          ${botaoAcao('Lista', 'formato', {id:'lista', icone:'list_alt', atributo:`aria-pressed="${estado.formato === 'lista'}"`})}
+        </div>
+      </div><div id="resultados"></div>`;
+  }
+
+  function semAcentos(texto) {
+    return String(texto || '').toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function tarefasFiltradas() {
+    const f = estado.filtros;
+    const busca = semAcentos(f.busca.trim());
+    return tarefasDoProjeto().filter(t => t.arquivada === (f.arquivo === 'arquivadas') && (!f.etapa || t.etapa === f.etapa) &&
+      (!f.responsavel || t.responsavelId === f.responsavel) && (!f.status || (f.status === 'atraso' ? atrasada(t) : t.status === f.status)) &&
+      (!busca || semAcentos(t.titulo + ' ' + t.descricao).includes(busca))).sort(ordenarPrazo);
+  }
+
+  function chipEtapa(tarefa) {
+    const etapa = etapaDe(tarefa.etapa);
+    return `<span class="stage-chip ac-${etapa.cor}">${escapar(etapa.nome)}</span>`;
+  }
+
+  function chipStatus(status) {
+    return `<span class="status ac-${status.cor}">${escapar(status.nome)}</span>`;
+  }
+
+  function prazoTarefa(tarefa) {
+    return `<span class="deadline-date ${atrasada(tarefa) ? 'overdue' : ''}">${atrasada(tarefa) ? 'Atrasada · ' : ''}${dataLegivel(tarefa.prazo)}</span>`;
+  }
+
+  function dependeEmAberto(tarefa) {
+    const outra = porId(estado.base.tarefas, tarefa.dependenciaId);
+    return outra && !concluida(outra) && !concluida(tarefa) ? outra : null;
+  }
+
+  function renderizarQuadro() {
+    const tarefas = tarefasFiltradas();
+    const alvo = $('resultados');
+    if (!tarefas.length) {
+      alvo.innerHTML = '<div class="panel empty">Nenhuma tarefa encontrada com esses filtros.</div>';
+      return;
+    }
+    if (estado.formato === 'lista') {
+      alvo.innerHTML = `<div class="panel table-wrap"><table class="tasks-table" aria-label="Tarefas ordenadas pelo prazo"><thead><tr><th scope="col">Tarefa</th><th scope="col">Etapa</th><th scope="col">Situação</th><th scope="col">Responsável</th><th scope="col">Prazo</th><th scope="col">Prioridade</th></tr></thead><tbody>${tarefas.map(t => {
+        const pessoa = porId(estado.base.equipe, t.responsavelId);
+        return `<tr><td><button class="task-link" type="button" data-acao="editar-tarefa" data-id="${escapar(t.id)}">${escapar(t.titulo)}</button></td><td>${chipEtapa(t)}</td><td>${chipStatus(situacaoDe(t.status))}</td><td>${pessoa ? `<span class="person-inline">${avatar(pessoa.id)}${escapar(pessoa.nome)}</span>` : '—'}</td><td>${prazoTarefa(t)}</td><td>${escapar((porId(estado.base.prioridades, t.prioridade) || {}).nome || '—')}</td></tr>`;
+      }).join('')}</tbody></table></div>`;
+      return;
+    }
+    const situacoes = estado.base.status.filter(s => !estado.filtros.status || estado.filtros.status === 'atraso' || estado.filtros.status === s.id);
+    alvo.innerHTML = `<div class="kanban" ${situacoes.length === 1 ? 'style="grid-template-columns:minmax(170px,270px)"' : ''}>${situacoes.map(status => {
+      const lista = tarefas.filter(t => t.status === status.id);
+      return `<section class="column" aria-label="${escapar(status.nome)}"><header class="column-header">${chipStatus(status)}<span class="count">${lista.length}</span></header>${lista.length ? lista.map(t => {
+        const dependencia = dependeEmAberto(t);
+        return `<button type="button" class="task-card" data-acao="editar-tarefa" data-id="${escapar(t.id)}">${chipEtapa(t)}<strong>${escapar(t.titulo)}</strong>${dependencia ? `<span class="card-detail waiting" title="${escapar(dependencia.titulo)}">Dependência em aberto</span>` : ''}<span class="task-card-footer">${prazoTarefa(t)}${avatar(t.responsavelId)}</span></button>`;
+      }).join('') : '<p class="column-empty">Sem tarefas</p>'}</section>`;
+    }).join('')}</div>`;
+  }
+
+  function fluxo() {
+    const tarefas = ativas();
+    const temProjeto = !!projetoAtual();
+    return `${cabecalho('Fluxo de software', 'Use os checklists para planejar e acompanhar cada etapa.')}
+      <div class="process-grid">${estado.base.etapas.map(etapa => {
+        const daEtapa = tarefas.filter(t => t.etapa === etapa.id);
+        return `<section class="panel process-card"><header><span class="stage-icon ac-${etapa.cor}">${icone(etapa.icone)}</span><h2>${escapar(etapa.nome)}</h2></header><p>${escapar(etapa.resumo)}</p><ul class="guide-list">${etapa.itens.map(item => `<li>${escapar(item)}</li>`).join('')}</ul>${temProjeto ? botaoAcao('Ver tarefas · ' + daEtapa.length, 'filtrar-etapa', {id:etapa.id, icone:'arrow_forward'}) : ''}</section>`;
+      }).join('')}</div>`;
+  }
+
+  function equipe() {
+    const tarefas = ativas();
+    return `${cabecalho('Equipe', `${estado.base.equipe.length} pessoas${projetoAtual() ? ' · Distribuição no projeto atual' : ''}`)}
+      <div class="team-grid">${estado.base.equipe.map(pessoa => {
+        const fazendo = tarefas.filter(t => t.responsavelId === pessoa.id && !concluida(t)).length;
+        const revisando = tarefas.filter(t => t.revisorId === pessoa.id && t.status === 'revisao').length;
+        return `<section class="panel team-card"><header>${avatar(pessoa.id)}<div><h2>${escapar(pessoa.nome)}</h2><p>${escapar(pessoa.papel)}</p></div></header><p class="team-meta"><strong>${fazendo}</strong> ${fazendo === 1 ? 'tarefa atribuída em aberto' : 'tarefas atribuídas em aberto'}<br><strong>${revisando}</strong> ${revisando === 1 ? 'revisão pendente' : 'revisões pendentes'}</p>${botaoAcao('Editar pessoa', 'editar-pessoa', {id:pessoa.id, icone:'edit'})}</section>`;
+      }).join('')}</div>`;
+  }
+
+  function campo(rotulo, nome, valor, tipo, atributos = '') {
+    const entrada = tipo === 'textarea' ? `<textarea name="${nome}" ${atributos}>${escapar(valor)}</textarea>` : `<input type="${tipo}" name="${nome}" value="${escapar(valor)}" ${atributos}>`;
+    return `<label class="field"><span>${rotulo}</span>${entrada}</label>`;
+  }
+
+  function campoSelect(rotulo, nome, lista, valor, semValor, obrigatorio = false) {
+    return `<label class="field"><span>${rotulo}</span><select name="${nome}" ${obrigatorio ? 'required' : ''}>${opcoes(lista, valor, semValor)}</select></label>`;
+  }
+
+  function checklist(etapaId, marcados = []) {
+    const etapa = etapaDe(etapaId);
+    return `<fieldset><legend>Checklist de ${escapar(etapa.nome.toLocaleLowerCase('pt-BR'))}</legend>${etapa.itens.map((item, i) => `<label class="check-row"><input type="checkbox" name="checklist" value="${i}" ${marcados.includes(String(i)) ? 'checked' : ''}>${escapar(item)}</label>`).join('')}</fieldset>`;
+  }
+
+  function mostrarEditor(titulo, acao, registro, corpo, rodape = '', somenteLeitura = false) {
+    editor.innerHTML = `<form id="form-editor" data-operacao="${acao}" data-id="${escapar(registro.id)}" data-versao="${escapar(registro.versao)}" data-projeto="${escapar(registro.projetoId)}">
+      <header class="editor-header"><h2 id="editor-titulo">${escapar(titulo)}</h2>${botaoAcao('Fechar', 'fechar', {icone:'close', compacto:true})}</header>
+      <div class="editor-body">${corpo}<p id="erro-form" class="form-error" role="alert" hidden></p></div>
+      <footer class="editor-footer">${rodape}<div>${botaoAcao(somenteLeitura ? 'Fechar' : 'Cancelar', 'fechar')}${somenteLeitura ? '' : '<button type="submit" class="button primary">Salvar</button>'}</div></footer></form>`;
+    if (somenteLeitura) editor.querySelectorAll('input, select, textarea').forEach(campo => { campo.disabled = true; });
+    editor.scrollTop = 0;
+    editor.showModal();
+    const primeiro = editor.querySelector('input:not([disabled])');
+    if (primeiro) primeiro.focus({preventScroll:true});
+  }
+
+  function editarTarefa(id, etapaInicial = '') {
+    const tarefa = id ? porId(estado.base.tarefas, id) : {projetoId:estado.projetoId, etapa:etapaInicial || estado.base.etapas[0].id, status:'a-fazer', prioridade:'media', checklist:[]};
+    if (!tarefa || !projetoAtual()) return;
+    const candidatas = tarefasDoProjeto().filter(t => t.id !== tarefa.id && (!t.arquivada || t.id === tarefa.dependenciaId)).sort(ordenarPrazo).map(t => ({id:t.id, nome:t.titulo + (t.arquivada ? ' (arquivada)' : '')}));
+    const link = urlSegura(tarefa.link);
+    const textoArquivo = tarefa.arquivada ? '<p class="editor-note">Tarefa arquivada. Restaure para editar.</p>' : '';
+    const corpo = `${textoArquivo}${campo('Título', 'titulo', tarefa.titulo, 'text', 'required maxlength="120"')}
+      <div class="fields-grid">
+        ${campoSelect('Etapa', 'etapa', estado.base.etapas, tarefa.etapa, undefined, true)}
+        ${campoSelect('Situação', 'status', estado.base.status, tarefa.status, undefined, true)}
+        ${campoSelect('Responsável', 'responsavelId', estado.base.equipe, tarefa.responsavelId, 'Selecione', true)}
+        ${campoSelect('Revisor', 'revisorId', estado.base.equipe, tarefa.revisorId, 'Sem revisor')}
+        ${campo('Prazo', 'prazo', tarefa.prazo, 'date')}
+        ${campoSelect('Prioridade', 'prioridade', estado.base.prioridades, tarefa.prioridade, undefined, true)}
+      </div>${campoSelect('Depende de', 'dependenciaId', candidatas, tarefa.dependenciaId, 'Sem dependência')}
+      <p id="aviso-dependencia" class="editor-note" hidden></p>
+      ${campo('Descrição', 'descricao', tarefa.descricao, 'textarea', 'maxlength="1800"')}
+      ${campo('Critério de aceitação', 'criterio', tarefa.criterio, 'textarea', 'maxlength="1000" placeholder="O que precisa acontecer para a entrega ser aceita?"')}
+      ${campo('Link do material', 'link', tarefa.link, 'url', 'maxlength="800" placeholder="https://"')}
+      ${link ? `<a href="${escapar(link)}" class="artifact-link" target="_blank" rel="noopener noreferrer">${icone('open_in_new')} Abrir material</a>` : ''}
+      <div id="checklist-editor">${checklist(tarefa.etapa, tarefa.checklist)}</div>`;
+    const acaoArquivo = tarefa.arquivada ? 'Restaurar' : 'Arquivar';
+    const rodape = id ? botaoAcao(acaoArquivo, 'arquivo-tarefa', {id, icone:tarefa.arquivada ? 'unarchive' : 'archive', classe:'subtle'}) : '';
+    mostrarEditor(id ? 'Detalhes da tarefa' : 'Nova tarefa', 'salvarTarefa', tarefa, corpo, rodape, tarefa.arquivada);
+    atualizarDependencia(tarefa.dependenciaId);
+    $('checklist-editor').dataset.etapa = tarefa.etapa;
+    editor.querySelector('[name="etapa"]').addEventListener('change', atualizarChecklist);
+    editor.querySelector('[name="dependenciaId"]').addEventListener('change', evento => atualizarDependencia(evento.target.value));
+  }
+
+  function atualizarChecklist(evento) {
+    const alvo = $('checklist-editor');
+    const anterior = alvo.dataset.etapa;
+    const formulario = $('form-editor');
+    if (!formulario.marcacoes) formulario.marcacoes = {};
+    formulario.marcacoes[anterior] = Array.from(alvo.querySelectorAll(':checked'), caixa => caixa.value);
+    const etapa = evento.target.value;
+    alvo.innerHTML = checklist(etapa, formulario.marcacoes[etapa]);
+    alvo.dataset.etapa = etapa;
+  }
+
+  function atualizarDependencia(id) {
+    const dependencia = porId(estado.base.tarefas, id);
+    const aviso = $('aviso-dependencia');
+    aviso.hidden = !dependencia || concluida(dependencia);
+    aviso.textContent = aviso.hidden ? '' : 'Aguardando a tarefa ' + dependencia.titulo + (dependencia.arquivada ? ' (arquivada).' : '.');
+  }
+
+  function editarProjeto(existente) {
+    const projeto = existente ? projetoAtual() : {};
+    if (!projeto) return;
+    const corpo = campo('Nome do projeto', 'nome', projeto.nome, 'text', 'required maxlength="90"') +
+      campo('Objetivo', 'objetivo', projeto.objetivo, 'textarea', 'maxlength="700"') + campo('Prazo do projeto', 'prazo', projeto.prazo, 'date');
+    mostrarEditor(existente ? 'Editar projeto' : 'Novo projeto', 'salvarProjeto', projeto, corpo);
+  }
+
+  function editarPessoa(id) {
+    const pessoa = porId(estado.base.equipe, id);
+    if (!pessoa) return;
+    const corpo = campo('Nome', 'nome', pessoa.nome, 'text', 'required maxlength="60"') + campo('Papel na equipe', 'papel', pessoa.papel, 'text', 'required maxlength="80"') +
+      campo('E-mail da conta Google', 'email', pessoa.email, 'email', 'maxlength="254" placeholder="Opcional para usar o Google Tarefas"');
+    mostrarEditor('Editar pessoa', 'salvarPessoa', pessoa, corpo);
+  }
+
+  async function enviarGoogleTarefas(botao) {
+    if (estado.enviando) return;
+    if (!estado.base.planilhaUrl) {
+      avisar('Ative o Google Tarefas na instalação do Google Planilhas para enviar tarefas.', false, 6500);
+      return;
+    }
+    const projeto = projetoAtual();
+    if (!projeto) return;
+    estado.enviando = true;
+    botao.disabled = true;
+    botao.setAttribute('aria-busy', 'true');
+    avisar('Enviando tarefas do projeto ' + projeto.nome + '…', false, 6500);
+    try {
+      const resultado = await chamar('enviarGoogleTarefas', {projetoId:projeto.id});
+      const resumo = `${resultado.novas} ${resultado.novas === 1 ? 'nova' : 'novas'}, ${resultado.atualizadas} ${resultado.atualizadas === 1 ? 'atualizada' : 'atualizadas'} e ${resultado.existentes} já na lista.`;
+      if (resultado.falha) avisar(resumo + ' Envio interrompido. ' + resultado.falha, true, 14000);
+      else if (!resultado.total) avisar('Você não tem tarefas em aberto neste projeto.', false, 6500);
+      else avisar('Google Tarefas · ' + resumo, false, 6500);
+    } catch (erro) {
+      avisar(mensagem(erro), true, 10000);
+    } finally {
+      estado.enviando = false;
+      const atual = conteudo.querySelector('[data-acao="enviar-google"]');
+      if (atual) {
+        atual.disabled = false;
+        atual.removeAttribute('aria-busy');
+      }
+    }
+  }
+
+  async function salvar(acao, dados) {
+    if (estado.salvando || estado.carregando) return;
+    estado.salvando = true;
+    const formulario = $('form-editor');
+    formulario.setAttribute('aria-busy', 'true');
+    const botoes = Array.from(formulario.querySelectorAll('button')).filter(botao => !botao.disabled);
+    botoes.forEach(botao => { botao.disabled = true; });
+    const erroCampo = $('erro-form');
+    erroCampo.hidden = true;
+    try {
+      estado.base = await chamar(acao, dados);
+      if (acao === 'salvarProjeto') {
+        estado.projetoId = estado.base.registroId;
+        if (!dados.id) navegar('visao');
+      }
+      editor.close();
+      renderizar();
+      avisar(mensagens[acao] || (dados.arquivada ? 'Tarefa arquivada.' : 'Tarefa restaurada.'));
+    } catch (erro) {
+      erroCampo.textContent = mensagem(erro);
+      erroCampo.hidden = false;
+      erroCampo.scrollIntoView({block:'nearest'});
+    } finally {
+      estado.salvando = false;
+      formulario.removeAttribute('aria-busy');
+      botoes.forEach(botao => { botao.disabled = false; });
+    }
+  }
+
+  function navegar(tela, filtros, formato) {
+    if (!estado.base) return;
+    estado.tela = tela;
+    if (filtros) estado.filtros = filtrosPadrao(filtros);
+    if (formato) estado.formato = formato;
+    renderizar();
+    conteudo.focus({preventScroll:true});
+    window.scrollTo(0, 0);
+  }
+
+  document.addEventListener('click', evento => {
+    const clicado = evento.target.closest('[data-acao]');
+    if (!clicado) return;
+    evento.preventDefault();
+    const {acao, id} = clicado.dataset;
+    if (acao === 'atualizar') carregar();
+    if (!estado.base || estado.carregando) return;
+    switch (acao) {
+      case 'nav': navegar(id); break;
+      case 'abrir-quadro': navegar('quadro', {status:id}, id === 'atraso' ? 'lista' : 'quadro'); break;
+      case 'abrir-lista': navegar('quadro', {}, 'lista'); break;
+      case 'filtrar-etapa': navegar('quadro', {etapa:id}); break;
+      case 'formato':
+        estado.formato = id;
+        conteudo.querySelectorAll('[data-acao="formato"]').forEach(botao => botao.setAttribute('aria-pressed', String(botao.dataset.id === id)));
+        renderizarQuadro();
+        break;
+      case 'enviar-google': enviarGoogleTarefas(clicado); break;
+      case 'nova-tarefa': editarTarefa('', id); break;
+      case 'editar-tarefa': editarTarefa(id); break;
+      case 'novo-projeto': editarProjeto(false); break;
+      case 'editar-projeto': editarProjeto(true); break;
+      case 'editar-pessoa': editarPessoa(id); break;
+      case 'fechar': if (!estado.salvando) editor.close(); break;
+      case 'arquivo-tarefa': {
+        const tarefa = porId(estado.base.tarefas, id);
+        const formulario = $('form-editor');
+        if (tarefa) salvar('arquivarTarefa', {id, versao:formulario.dataset.versao, arquivada:!tarefa.arquivada});
+        break;
+      }
+    }
+  });
+
+  document.addEventListener('change', evento => {
+    const alvo = evento.target;
+    if (alvo.id === 'projeto-atual') {
+      estado.projetoId = alvo.value;
+      estado.filtros = filtrosPadrao();
+      renderizar();
+    } else if (alvo.id.startsWith('filtro-') && alvo.id !== 'filtro-busca') {
+      estado.filtros[alvo.id.slice(7)] = alvo.value;
+      renderizarQuadro();
+    }
+  });
+
+  document.addEventListener('input', evento => {
+    if (evento.target.id === 'filtro-busca') {
+      estado.filtros.busca = evento.target.value;
+      renderizarQuadro();
+    }
+  });
+
+  editor.addEventListener('cancel', evento => { if (estado.salvando) evento.preventDefault(); });
+  editor.addEventListener('submit', evento => {
+    evento.preventDefault();
+    const formulario = evento.target;
+    const campos = new FormData(formulario);
+    const dados = Object.assign(Object.fromEntries(campos), {id:formulario.dataset.id, versao:formulario.dataset.versao, projetoId:formulario.dataset.projeto, checklist:campos.getAll('checklist')});
+    salvar(formulario.dataset.operacao, dados);
+  });
+
+  carregar();
+})();
+</script>
+
+</body>
+</html>
